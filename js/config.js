@@ -9,7 +9,7 @@ export const CONFIG = {
   // A page where people can chip in (GitHub Sponsors, Ko-fi, Buy Me a Coffee ...). https only.
   support: {
     label: "Support Telisik",
-    url: "",
+    url: "https://github.com/sponsors/juw12",
   },
   // One text line in the footer, always prefixed with the word "Sponsor". https only.
   sponsor: {
