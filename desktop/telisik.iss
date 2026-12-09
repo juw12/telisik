@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{715FBD38-6147-5943-BE5F-8435AD9614FB}
 AppName=Telisik
 AppVersion={#AppVersion}
 AppVerName=Telisik {#AppVersion}
